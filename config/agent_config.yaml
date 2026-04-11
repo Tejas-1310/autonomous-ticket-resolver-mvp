@@ -1,0 +1,125 @@
+# JIRA/Trello Automation Agent Configuration
+
+# Platform Selection (trello or jira)
+platform:
+  type: "trello"  # Change to "jira" for JIRA integration
+
+# Trello Connection Settings (for local development)
+trello:
+  api_key: "${TRELLO_API_KEY}"
+  token: "${TRELLO_TOKEN}"
+  board_id: "${TRELLO_BOARD_ID}"
+
+# JIRA Connection Settings (for enterprise)
+jira:
+  server_url: "https://your-company.atlassian.net"
+  username: "${JIRA_USERNAME}"
+  api_token: "${JIRA_API_TOKEN}"
+  project_key: "${JIRA_PROJECT_KEY}"
+
+# File and Activity Monitoring
+monitoring:
+  # Paths to monitor for file changes
+  watch_paths:
+    - "."
+    - "src"
+    - "lib"
+  
+  # File patterns to monitor
+  file_patterns:
+    - "*.py"
+    - "*.js"
+    - "*.ts"
+    - "*.tsx"
+    - "*.java"
+    - "*.cs"
+    - "*.cpp"
+    - "*.c"
+    - "*.h"
+    - "*.go"
+    - "*.rs"
+    - "*.php"
+    - "*.rb"
+    - "*.sql"
+  
+  # Patterns to ignore
+  ignore_patterns:
+    - "node_modules"
+    - ".git"
+    - "__pycache__"
+    - ".vscode"
+    - ".idea"
+    - "*.log"
+    - "*.tmp"
+    - "dist"
+    - "build"
+    - "target"
+  
+  # Update interval in minutes
+  update_interval: 30
+  
+  # Threshold for significant changes
+  significant_change_threshold: 3
+
+# Progress Analysis Settings
+analysis:
+  significant_change_threshold: 3
+  progress_keywords:
+    - "implement"
+    - "add"
+    - "create"
+    - "build"
+    - "develop"
+    - "code"
+    - "fix"
+    - "resolve"
+    - "solve"
+    - "debug"
+    - "patch"
+    - "test"
+    - "verify"
+    - "validate"
+    - "check"
+    - "refactor"
+    - "optimize"
+    - "improve"
+    - "enhance"
+    - "update"
+    - "modify"
+    - "change"
+    - "edit"
+
+# Notification Settings
+notifications:
+  enabled: false
+  stakeholders:
+    - "manager@company.com"
+    - "ba@company.com"
+  update_frequency: "hourly"
+  
+  # Email notifications
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    username: "${EMAIL_USERNAME}"
+    password: "${EMAIL_PASSWORD}"
+  
+  # Slack notifications
+  slack:
+    enabled: false
+    webhook_url: "${SLACK_WEBHOOK_URL}"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/agent.log"
+  max_size_mb: 10
+  backup_count: 5
+
+# Demo Mode Settings
+demo:
+  fast_updates: true
+  update_interval: 5  # minutes
+  verbose_logging: true
+  simulate_delays: true

@@ -1,0 +1,22 @@
+2026-04-11 08:14:44 - root - INFO - Logging setup completed
+2026-04-11 08:14:44 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:14:44 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:14:44 - agent.core.trello_client - ERROR - Trello connection failed: 401
+2026-04-11 08:15:09 - root - INFO - Logging setup completed
+2026-04-11 08:15:09 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:15:09 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:15:09 - agent.core.trello_client - ERROR - Trello connection failed: 401
+2026-04-11 08:25:25 - root - INFO - Logging setup completed
+2026-04-11 08:25:25 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:25:25 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:25:25 - agent.core.trello_client - INFO - Connected to Trello as Tejas Ganesh Shenoy
+2026-04-11 08:29:12 - root - INFO - Logging setup completed
+2026-04-11 08:29:12 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:29:12 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:29:12 - agent.core.agent_manager - INFO - Starting work on ticket yz9KQVKk
+2026-04-11 08:29:12 - agent.core.trello_client - ERROR - List 'In Progress' not found
+2026-04-11 08:29:12 - agent.core.trello_client - INFO - Added comment to card yz9KQVKk
+2026-04-11 08:29:12 - agent.core.activity_monitor - INFO - Watching . for changes
+2026-04-11 08:29:12 - agent.core.activity_monitor - INFO - Watching src for changes
+2026-04-11 08:29:12 - agent.core.activity_monitor - INFO - Started monitoring activity for ticket yz9KQVKk
+2026-04-11 08:29:12 - agent.core.agent_manager - INFO - Successfully started work on yz9KQVKk
