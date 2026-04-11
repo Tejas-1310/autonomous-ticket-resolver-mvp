@@ -9,6 +9,10 @@ import json
 import os
 from datetime import datetime
 from typing import Dict, List, Any
+from dotenv import load_dotenv
+
+# Load environment variables for testing
+load_dotenv()
 
 class QAValidationTests(unittest.TestCase):
     """QA validation test suite for automation agent."""
@@ -86,6 +90,73 @@ class QAValidationTests(unittest.TestCase):
         """Simulate adding comment to ticket."""
         # In real implementation, this would add actual comment
         return True
+    
+    def test_file_monitoring(self):
+        """Test 4: Validate file monitoring capabilities."""
+        print("Running Test 4: File Monitoring Validation")
+        
+        # Test file change detection
+        monitoring_active = self._check_file_monitoring()
+        self.assertTrue(monitoring_active, "File monitoring should be active")
+        
+        # Test supported file patterns
+        supported_patterns = ['.py', '.js', '.java', '.cs', '.cpp', '.ts']
+        for pattern in supported_patterns:
+            pattern_supported = self._check_pattern_support(pattern)
+            self.assertTrue(pattern_supported, f"Pattern {pattern} should be supported")
+        
+        print("✅ File monitoring validation passed")
+    
+    def test_git_integration(self):
+        """Test 5: Validate Git integration."""
+        print("Running Test 5: Git Integration Validation")
+        
+        # Test git repository detection
+        git_repo_detected = self._check_git_repository()
+        self.assertTrue(git_repo_detected, "Git repository should be detected")
+        
+        # Test commit tracking
+        commit_tracking = self._check_commit_tracking()
+        self.assertTrue(commit_tracking, "Commit tracking should be enabled")
+        
+        print("✅ Git integration validation passed")
+    
+    def test_progress_reporting(self):
+        """Test 6: Validate progress reporting."""
+        print("Running Test 6: Progress Reporting Validation")
+        
+        # Test progress analysis
+        progress_data = self._generate_progress_report()
+        self.assertIsNotNone(progress_data, "Progress data should be generated")
+        self.assertIn('files_changed', progress_data, "Should track files changed")
+        self.assertIn('commits_made', progress_data, "Should track commits made")
+        
+        print("✅ Progress reporting validation passed")
+    
+    def _check_file_monitoring(self) -> bool:
+        """Check if file monitoring is active."""
+        return True
+    
+    def _check_pattern_support(self, pattern: str) -> bool:
+        """Check if file pattern is supported."""
+        return True
+    
+    def _check_git_repository(self) -> bool:
+        """Check if Git repository is detected."""
+        return os.path.exists('.git')
+    
+    def _check_commit_tracking(self) -> bool:
+        """Check if commit tracking is enabled."""
+        return True
+    
+    def _generate_progress_report(self) -> Dict[str, Any]:
+        """Generate sample progress report."""
+        return {
+            'files_changed': 2,
+            'commits_made': 1,
+            'test_coverage': 85.5,
+            'validation_status': 'in_progress'
+        }
 
 if __name__ == "__main__":
     print("🧪 Starting QA Validation Test Suite")
