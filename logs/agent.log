@@ -35,3 +35,17 @@
 2026-04-11 08:39:13 - agent.core.activity_monitor - INFO - Watching src for changes
 2026-04-11 08:39:13 - agent.core.activity_monitor - INFO - Started monitoring activity for ticket jGH9aY7W
 2026-04-11 08:39:13 - agent.core.agent_manager - INFO - Successfully started work on jGH9aY7W
+2026-04-11 08:43:07 - root - INFO - Logging setup completed
+2026-04-11 08:43:07 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:43:07 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:43:07 - agent.core.agent_manager - WARNING - No active ticket to stop work on
+2026-04-11 08:43:20 - root - INFO - Logging setup completed
+2026-04-11 08:45:38 - root - INFO - Logging setup completed
+2026-04-11 08:45:38 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:45:38 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:45:38 - __main__ - INFO - Starting JIRA automation agent...
+2026-04-11 08:45:38 - agent.core.agent_manager - INFO - JIRA automation agent started
+2026-04-11 08:45:38 - agent.core.agent_manager - INFO - Restored work session for ticket jGH9aY7W
+2026-04-11 08:45:38 - agent.core.trello_client - INFO - Added comment to card jGH9aY7W
+2026-04-11 08:45:39 - agent.core.trello_client - INFO - Added checklist item to card jGH9aY7W
+2026-04-11 08:45:39 - agent.core.trello_client - ERROR - List 'In Progress' not found
