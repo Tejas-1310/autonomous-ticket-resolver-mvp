@@ -204,19 +204,39 @@ class TrelloClient:
             return False
     
     async def _get_list_id_by_name(self, list_name: str) -> Optional[str]:
-        """Get list ID by name."""
+        """Get list ID by name with flexible matching."""
         try:
             url = f"{self.base_url}/boards/{self.board_id}/lists"
+            
+            # Map standard names to possible variations
+            list_name_mapping = {
+                "To Do": ["To Do", "To-do", "Todo", "Backlog"],
+                "In Progress": ["In Progress", "Doing", "In-Progress", "Working", "Active"],
+                "Code Review": ["Code Review", "Review", "Testing", "QA"],
+                "Done": ["Done", "Done 🎉", "Completed", "Complete", "Finished"]
+            }
             
             async with aiohttp.ClientSession() as session:
                 async with session.get(url, params=self.auth_params) as response:
                     if response.status == 200:
                         lists = await response.json()
-                        for list_item in lists:
-                            if list_item['name'].lower() == list_name.lower():
-                                return list_item['id']
+                        
+                        # First try exact match
+                        for lst in lists:
+                            if lst['name'] == list_name:
+                                return lst['id']
+                        
+                        # Then try mapped variations
+                        possible_names = list_name_mapping.get(list_name, [list_name])
+                        for lst in lists:
+                            if lst['name'] in possible_names:
+                                self.logger.info(f"Mapped '{list_name}' to '{lst['name']}'")
+                                return lst['id']
+                        
+                        self.logger.warning(f"List '{list_name}' not found. Available lists: {[lst['name'] for lst in lists]}")
                         return None
                     else:
+                        self.logger.error(f"Failed to get lists: {response.status}")
                         return None
                         
         except Exception as e:

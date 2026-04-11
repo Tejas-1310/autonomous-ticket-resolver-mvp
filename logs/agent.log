@@ -49,3 +49,26 @@
 2026-04-11 08:45:38 - agent.core.trello_client - INFO - Added comment to card jGH9aY7W
 2026-04-11 08:45:39 - agent.core.trello_client - INFO - Added checklist item to card jGH9aY7W
 2026-04-11 08:45:39 - agent.core.trello_client - ERROR - List 'In Progress' not found
+2026-04-11 08:50:23 - root - INFO - Logging setup completed
+2026-04-11 08:50:23 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 08:50:23 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 08:50:23 - agent.core.agent_manager - WARNING - No active ticket to stop work on
+2026-04-11 10:21:05 - root - INFO - Logging setup completed
+2026-04-11 10:21:05 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 10:21:05 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 10:21:05 - agent.core.agent_manager - INFO - Starting work on ticket NQXjOBoH
+2026-04-11 10:21:05 - agent.core.trello_client - INFO - Mapped 'In Progress' to 'Doing'
+2026-04-11 10:21:05 - agent.core.trello_client - INFO - Moved card NQXjOBoH to In Progress
+2026-04-11 10:21:06 - agent.core.trello_client - INFO - Added comment to card NQXjOBoH
+2026-04-11 10:21:06 - agent.core.activity_monitor - INFO - Watching . for changes
+2026-04-11 10:21:06 - agent.core.activity_monitor - INFO - Watching src for changes
+2026-04-11 10:21:06 - agent.core.activity_monitor - INFO - Started monitoring activity for ticket NQXjOBoH
+2026-04-11 10:21:06 - agent.core.agent_manager - INFO - Successfully started work on NQXjOBoH
+2026-04-11 10:25:36 - root - INFO - Logging setup completed
+2026-04-11 10:25:36 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 10:25:36 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 10:25:36 - agent.core.agent_manager - WARNING - No active ticket to stop work on
+2026-04-11 10:43:30 - root - INFO - Logging setup completed
+2026-04-11 10:43:30 - agent.core.config_manager - INFO - Loaded configuration from config/agent_config.yaml
+2026-04-11 10:43:30 - agent.core.platform_manager - INFO - Using Trello platform
+2026-04-11 10:43:30 - __main__ - ERROR - Agent error: ProgressAnalyzer.__init__() missing 1 required positional argument: 'config'

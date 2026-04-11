@@ -12,10 +12,13 @@ gitpython>=3.1.0
 python-dotenv>=0.19.0
 click>=8.0.0
 
+# Template engine for code generation
+jinja2>=3.1.0
+
 # Development dependencies (optional)
 pytest>=7.0.0
 pytest-asyncio>=0.21.0
-black>=22.0.0
+black>=23.0.0
 flake8>=4.0.0
 
 # For Windows compatibility
