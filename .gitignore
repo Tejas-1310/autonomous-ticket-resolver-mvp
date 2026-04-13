@@ -28,6 +28,12 @@ logs/
 *.log
 data/state.json
 
+# ── Project runtime / internal ────────────────────────────────────────────────
+.windsurf/
+data/
+logs/
+scripts/
+
 # ── IDE / OS ──────────────────────────────────────────────────────────────────
 .vscode/
 .idea/
