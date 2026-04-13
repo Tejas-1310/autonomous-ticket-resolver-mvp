@@ -292,24 +292,6 @@ For enterprise deployment:
 4. Add tests
 5. Submit pull request
 
-## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🆘 Support
 
-For support and questions:
-
-1. Check the troubleshooting section
-2. Review workflow documentation
-3. Check logs for error messages
-4. Create an issue with detailed information
-
-## 🎯 Roadmap
-
-- [ ] Support for additional project management tools
-- [ ] Advanced analytics and reporting
-- [ ] Machine learning for better progress prediction
-- [ ] Mobile app for stakeholder notifications
-- [ ] Integration with CI/CD pipelines
-- [ ] Custom workflow definitions
