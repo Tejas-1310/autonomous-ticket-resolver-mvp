@@ -1,0 +1,40 @@
+# ── Credentials (NEVER commit these) ─────────────────────────────────────────
+.env
+*.env
+.env.local
+.env.production
+secrets.yaml
+secrets.json
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ── Logs & runtime data ───────────────────────────────────────────────────────
+logs/
+*.log
+data/state.json
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Generated / binary ────────────────────────────────────────────────────────
+*.pdf
+*.pyc
+node_modules/

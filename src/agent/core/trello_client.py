@@ -184,6 +184,20 @@ class TrelloClient:
             self.logger.error(f"Error searching cards: {e}")
             return []
     
+    async def get_card_comments(self, card_id: str) -> List[Dict]:
+        """Get all comments on a card, newest first."""
+        try:
+            url = f"{self.base_url}/cards/{card_id}/actions"
+            params = {**self.auth_params, "filter": "commentCard"}
+            async with aiohttp.ClientSession() as session:
+                async with session.get(url, params=params) as response:
+                    if response.status == 200:
+                        return await response.json()
+                    return []
+        except Exception as e:
+            self.logger.error(f"Error getting comments for {card_id}: {e}")
+            return []
+
     async def test_connection(self) -> bool:
         """Test connection to Trello."""
         try:
